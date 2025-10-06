@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { AugmentedUser, fetchUsers, clearUsersCache } from '../services/users';
-import { COLUMNS, COMPANY_C_REGEX, BIZ_REGEX, SORT_ACCESSOR, ariaSortAttr, SORT_ICONS, SortKey, SortState, ColumnDef } from './tableConfig';
+import { COLUMNS, COMPANY_C_REGEX, BIZ_REGEX, SORT_ACCESSOR, ariaSortAttr, SORT_ICONS, SortKey, SortState, ColumnDef } from '../lib/table-config';
 
 interface State {
   status: 'idle' | 'loading' | 'error' | 'success';
