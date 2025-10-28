@@ -80,6 +80,3 @@ Resizing: Hover near the right edge of a header to reveal the resize handle (wid
 - Extraction of cell renderers + expanded test coverage (sorting & resizing interactions)
 - Data fetching library (TanStack Query) for background refresh & stale caching
 - Full accessibility audit (contrast in all themes, focus ring in high contrast, resize handle ARIA live feedback)
-
----
-Prepared for the take-home exercise.
